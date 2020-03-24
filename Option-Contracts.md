@@ -1,14 +1,14 @@
-### Get Available Strikes
+### [Get Available Strikes](https://www.ally.com/api/invest/documentation/market-options-strikes-get/)
 ```python
 strikes = a.get_strike_prices('TSLA')
 ```
 
-### Get Available Expiration Dates
+### [Get Available Expiration Dates](https://www.ally.com/api/invest/documentation/market-options-expirations-get/)
 ```python
 dates = a.get_exp_dates('tsla')
 ```
 
-###  Searching for Options
+###  [Searching for Options](https://www.ally.com/api/invest/documentation/market-options-search-get-post/)
 Ally provides a flexible interface to search for contracts that meet certain criteria,
 like strike price, or expiration date, among other things.
 
@@ -27,7 +27,6 @@ Operators:
 * GTE (>=)
 * EQ (==)
 
-[Here's a complete list of queries](https://www.ally.com/api/invest/documentation/market-options-search-get-post/)
 
 Leave `fields` empty to get everything, otherwise specify what you want, in list form, or comma-separated.
 
