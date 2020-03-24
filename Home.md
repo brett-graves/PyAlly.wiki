@@ -6,7 +6,7 @@ Ally Bank's investment platform is perfect for smaller investors who value a mat
 After setting up API keys, PyAlly can provide the basic/essential Ally brokerage transaction functions from a simple python request.
 
 
-## Documentation
+## [Documentation](https://github.com/alienbrett/PyAlly/wiki)
 * **Getting Started**
     * [Install](https://github.com/alienbrett/PyAlly/wiki/Installation)
     * [Account Operations](https://github.com/alienbrett/PyAlly/wiki/Account-Operations)
