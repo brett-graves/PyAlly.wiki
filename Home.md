@@ -5,21 +5,22 @@ Ally Bank's investment platform is perfect for smaller investors who value a mat
 
 After setting up API keys, PyAlly can provide the basic/essential Ally brokerage transaction functions from a simple python request.
 
-## Supported features
-* Stock buy/sell/short/buy-to-cover orders
-* Query account transaction history
-* Represent account holdings
-* Query account holdings
-* Orders supported:
-    * Market
-    * Stop
-    * Limit
-    * Stop Limit
-    * Stop Loss
-* Instrument quotes
-* Option trading
 
-## Requirements
-* requests-oathlib
-* requests
-* matplotlib
+## Documentation
+* **Getting Started**
+    * [Install](https://github.com/alienbrett/PyAlly/wiki/Installation)
+    * [Account Operations](https://github.com/alienbrett/PyAlly/wiki/Account-Operations)
+* **Getting Data**
+    * [Quotes](https://github.com/alienbrett/PyAlly/wiki/Getting-Quotes)
+    * [Options Info](https://github.com/alienbrett/PyAlly/wiki/Option-Contracts)
+* **Orders**
+    * [Creating an Order](https://github.com/alienbrett/PyAlly/wiki/Order-Creation)
+    * [Submitting an Order](https://github.com/alienbrett/PyAlly/wiki/Order-operations)
+
+## Contributors
+* [Brett Graves](https://github.com/alienbrett)
+* [Rob Valadez](https://github.com/Rob-Valdez)
+
+Message me on Github or [send an email](mailto:alienbrett648@gmail.com) if you enjoyed the project or thought it could be improved. I do my best to code with quality but sometimes it is easier said than done. Anyone with an interest with an eye for detail is welcome to contribute.
+
+If you're dying to buy me a beer, I accept venmo at @alienbrett. That said, feel no obligation; this is free software and it's here for you to use.
