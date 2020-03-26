@@ -8,6 +8,7 @@ Can specify a range to pull transactions from
 * 'current_week'
 * 'current_month'
 * 'last_month'
+
 Can also specify which transactions to pull,
 * 'all' (default)
 * 'bookkeeping'
