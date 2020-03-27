@@ -8,7 +8,7 @@ After setting up API keys, PyAlly can provide the basic/essential Ally brokerage
 
 ## [Documentation](https://github.com/alienbrett/PyAlly/wiki)
 * **Getting Started**
-    * [Install](https://github.com/alienbrett/PyAlly/wiki/Installation)
+    * [Getting Started](https://github.com/alienbrett/PyAlly/wiki/Getting-Started)
     * [Account Operations](https://github.com/alienbrett/PyAlly/wiki/Account-Operations)
 * **Getting Data**
     * [Quotes](https://github.com/alienbrett/PyAlly/wiki/Getting-Quotes)
