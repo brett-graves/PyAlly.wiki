@@ -28,6 +28,18 @@ params = {
 }
 a = ally.Ally(params)
 ```
+### From File
+
+Parameters can also be read from a JSON file:
+`params.json`
+```
+{
+    'resource_owner_secret':XXXX,
+    'resource_owner_key':XXXX,
+    'client_secret':XXXX,
+    'client_key':XXXX
+}
+```
 
 ### Specifying Account Number
 
