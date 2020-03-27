@@ -19,6 +19,7 @@ After setting up API keys, PyAlly can provide the basic/essential Ally brokerage
 
 ## Contributors
 * [Brett Graves](https://github.com/alienbrett)
+* [Cole Fox](https://github.com/coalfocks)
 * [Rob Valadez](https://github.com/Rob-Valdez)
 
 Message me on Github or [send an email](mailto:alienbrett648@gmail.com) if you enjoyed the project or thought it could be improved. I do my best to code with quality but sometimes it is easier said than done. Anyone with an interest with an eye for detail is welcome to contribute.
