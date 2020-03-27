@@ -1,3 +1,4 @@
+## [Documentation](https://github.com/alienbrett/PyAlly/wiki)
 * **Getting Started**
     * [Getting Started](https://github.com/alienbrett/PyAlly/wiki/Getting-Started)
     * [Account Operations](https://github.com/alienbrett/PyAlly/wiki/Account-Operations)
@@ -7,4 +8,3 @@
 * **Orders**
     * [Creating an Order](https://github.com/alienbrett/PyAlly/wiki/Order-Creation)
     * [Submitting an Order](https://github.com/alienbrett/PyAlly/wiki/Order-operations)
-* [About](https://github.com/alienbrett/PyAlly/wiki/)
