@@ -5,10 +5,12 @@ import ally
 
 Then, we can create an an API object a couple different ways:
 
-If the account variables are specified as recommended above,
+If the account variables are specified as recommended,
 ```python
 a = ally.Ally()
 ```
+And you're done!
+
 
 However, variables can be passed in on instantiation. This way, no account variables need to be set
 
