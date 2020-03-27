@@ -24,4 +24,14 @@ params = {
 a = ally.Ally(params)
 ```
 
-The object allows 
+The object allows account numbers to be specified at each relevant function call, or to be specified as a
+permanent parameter like the API keys. If the account number isn't specified as an environment variable:
+
+```python
+params = {
+    ... # see above
+    'account' : 12345678
+}
+a = ally.Ally(params)
+
+Now you're ready to make API calls with your new object.
