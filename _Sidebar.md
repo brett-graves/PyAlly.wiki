@@ -11,3 +11,4 @@
 * **Other**
     * [Utility](https://github.com/alienbrett/PyAlly/wiki/Utility-Functions)
     * [Watchlists](https://github.com/alienbrett/PyAlly/wiki/Watchlist-Operations)
+    * [Toplists](https://github.com/alienbrett/PyAlly/wiki/Top-Lists)
