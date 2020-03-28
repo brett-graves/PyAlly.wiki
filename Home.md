@@ -19,7 +19,7 @@ After setting up API keys, PyAlly can provide the basic/essential Ally brokerage
 * **Other**
     * [Utility](https://github.com/alienbrett/PyAlly/wiki/Utility-Functions)
     * [Watchlists](https://github.com/alienbrett/PyAlly/wiki/Watchlist-Operations)
-
+    * [Toplists](https://github.com/alienbrett/PyAlly/wiki/Top-Lists)
 
 ## Contributors
 * [Brett Graves](https://github.com/alienbrett)
