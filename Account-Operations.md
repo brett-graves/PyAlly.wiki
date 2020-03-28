@@ -3,21 +3,21 @@
 Returns list of dictionaries, each one holding a transaction.
 
 Can specify a range to pull transactions from
-* 'all' (default)
+* 'all' [default]
 * 'today'
 * 'current_week'
 * 'current_month'
 * 'last_month'
 
 Can also specify which transactions to pull,
-* 'all' (default)
+* 'all' [default]
 * 'bookkeeping'
 * 'trade'
 ```python
 trans_history = a.account_history(
     account=12345678, # (optional)
-    type="all",
-    range="current_week"
+    type_="all",
+    range_="current_week"
 )
 ```
 
