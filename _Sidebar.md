@@ -8,3 +8,5 @@
 * **Orders**
     * [Creating an Order](https://github.com/alienbrett/PyAlly/wiki/Order-Creation)
     * [Submitting an Order](https://github.com/alienbrett/PyAlly/wiki/Order-operations)
+* **Other**
+    * [Utility](https://github.com/alienbrett/PyAlly/wiki/Utility-Functions)
