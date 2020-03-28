@@ -8,7 +8,11 @@ The API provides a nice way to grab top lists for different exchanges during the
 * 'toppctgainers'
 
 `exchange` must be one of
-* 'A' => American Stock exchange                                                                                                                                                                                                             * 'N' => NYSE                                                                                                                                                                                                                                * 'Q' => Nasdaq                                                                                                                                                                                                                              * 'U' => Nasdaq Bulletin Board                                                                                                                                                                                                               * 'V' => Nasdaq OTC Other
+* 'A' => American Stock exchange
+* 'N' => NYSE
+* 'Q' => Nasdaq
+* 'U' => Nasdaq Bulletin Board
+* 'V' => Nasdaq OTC Other
 
 ```python
 a.toplists (
