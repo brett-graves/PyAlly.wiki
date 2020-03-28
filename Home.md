@@ -16,6 +16,10 @@ After setting up API keys, PyAlly can provide the basic/essential Ally brokerage
 * **Orders**
     * [Creating an Order](https://github.com/alienbrett/PyAlly/wiki/Order-Creation)
     * [Submitting an Order](https://github.com/alienbrett/PyAlly/wiki/Order-operations)
+* **Other**
+    * [Utility](https://github.com/alienbrett/PyAlly/wiki/Utility-Functions)
+    * [Watchlists](https://github.com/alienbrett/PyAlly/wiki/Watchlist-Operations)
+
 
 ## Contributors
 * [Brett Graves](https://github.com/alienbrett)
