@@ -20,6 +20,12 @@ trans_history = a.account_history(
     range_="current_week"
 )
 ```
+#### Current Accounts
+Get current accounts in JSON dict format. (Includes account cash)
+
+``` python
+accounts = a.get_accounts()
+```
 
 #### Current Account Holdings
 Get current holdings for an account in JSON dict format.
