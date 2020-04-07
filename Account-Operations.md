@@ -52,3 +52,21 @@ pie_file = a.holdings_chart(
     regen=True
 )
 ```
+
+#### Cash Balances
+Ally provides information cash held (and on hold) in a specified account.
+```python
+a.get_cash( account = 1234567 )
+# output
+>> {
+    'accruedinterest': '0',
+    'cash': '1.00',
+    'cashavailable': '0',
+    'marginbalance': '1.00',
+    'mmf': '0',
+    'total': '1.00',
+    'uncleareddeposits': '0',
+    'unsettledfunds': '0',
+    'yield': '0'
+}
+```
