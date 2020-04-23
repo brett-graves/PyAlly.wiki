@@ -20,7 +20,7 @@ Interval can be
 
 ```python
 a.timesales (
-    symbol='spy',
+    symbols='spy',
     interval='5min',
     rpp=10, # [default]
     index=1,
