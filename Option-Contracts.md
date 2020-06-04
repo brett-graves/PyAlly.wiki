@@ -33,7 +33,7 @@ Leave `fields` empty to get everything, otherwise specify what you want, in list
 ```python
 available_options = a.search_options(
     symbol='SPY',
-    query='xdate-eq:20201231', # Mature on 2020-12-31
+    query=["xdate-eq:20201231","strikeprice-eq:180"], # Mature on 2020-12-31
     fields=['bid','ask'] # 'bid,ask' also works. Function properly formats a list or a string
 )
 ```
